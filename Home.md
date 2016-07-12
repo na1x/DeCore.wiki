@@ -1,4 +1,4 @@
-- [C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
+- [C++ Style Guide](https://google.github.io/styleguide/cppguide.html) and [cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint)
 
 TODO: add sub pages:
  - feature request specification
