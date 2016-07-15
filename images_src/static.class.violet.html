@@ -1,0 +1,511 @@
+<HTML>
+<HEAD>
+<META name="description"
+	content="Violet UML Editor cross format document" />
+<META name="keywords" content="Violet, UML" />
+<META charset="UTF-8" />
+<SCRIPT type="text/javascript">
+	function switchVisibility() {
+		var obj = document.getElementById("content");
+		obj.style.display = (obj.style.display == "block") ? "none" : "block";
+	}
+</SCRIPT>
+</HEAD>
+<BODY>
+	This file was generated with Violet UML Editor 2.1.0.
+	&nbsp;&nbsp;(&nbsp;<A href=# onclick="switchVisibility()">View Source</A>&nbsp;/&nbsp;<A href="http://sourceforge.net/projects/violet/files/violetumleditor/" target="_blank">Download Violet</A>&nbsp;)
+	<BR />
+	<BR />
+	<SCRIPT id="content" type="text/xml"><![CDATA[<ClassDiagramGraph id="1">
+  <nodes id="2">
+    <ClassNode id="3">
+      <children id="4"/>
+      <location class="Point2D.Double" id="5" x="110.0" y="160.0"/>
+      <id id="6" value="4979658d-0f62-48a6-8614-dabf3db1c05d"/>
+      <revision>1</revision>
+      <backgroundColor id="7">
+        <red>255</red>
+        <green>255</green>
+        <blue>255</blue>
+        <alpha>255</alpha>
+      </backgroundColor>
+      <borderColor id="8">
+        <red>0</red>
+        <green>0</green>
+        <blue>0</blue>
+        <alpha>255</alpha>
+      </borderColor>
+      <textColor reference="8"/>
+      <name id="9" justification="1" size="3" underlined="false">
+        <text>Engine</text>
+      </name>
+      <attributes id="10" justification="0" size="4" underlined="false">
+        <text>stl::map&lt;PlayerId, Player&gt; mPlayers
+stl::map&lt;PlayerId, CardSet&gt;mPlayersCards</text>
+      </attributes>
+      <methods id="11" justification="0" size="4" underlined="false">
+        <text></text>
+      </methods>
+    </ClassNode>
+    <ClassNode id="12">
+      <children id="13"/>
+      <location class="Point2D.Double" id="14" x="600.0" y="280.0"/>
+      <id id="15" value="62caf268-02cd-407f-8e62-956f331c2e44"/>
+      <revision>1</revision>
+      <backgroundColor reference="7"/>
+      <borderColor reference="8"/>
+      <textColor reference="8"/>
+      <name id="16" justification="1" size="3" underlined="false">
+        <text>Card</text>
+      </name>
+      <attributes id="17" justification="0" size="4" underlined="false">
+        <text>Suit mSuit
+Rank mRank</text>
+      </attributes>
+      <methods id="18" justification="0" size="4" underlined="false">
+        <text></text>
+      </methods>
+    </ClassNode>
+    <ClassNode id="19">
+      <children id="20"/>
+      <location class="Point2D.Double" id="21" x="520.0" y="450.0"/>
+      <id id="22" value="226582e9-4404-4303-9037-e98299b1f8ec"/>
+      <revision>1</revision>
+      <backgroundColor reference="7"/>
+      <borderColor reference="8"/>
+      <textColor reference="8"/>
+      <name id="23" justification="1" size="3" underlined="false">
+        <text>enum Suit</text>
+      </name>
+      <attributes id="24" justification="0" size="4" underlined="false">
+        <text></text>
+      </attributes>
+      <methods id="25" justification="0" size="4" underlined="false">
+        <text></text>
+      </methods>
+    </ClassNode>
+    <ClassNode id="26">
+      <children id="27"/>
+      <location class="Point2D.Double" id="28" x="680.0" y="450.0"/>
+      <id id="29" value="f240d8b6-8e89-482f-8ab4-9b10d8ff8f56"/>
+      <revision>1</revision>
+      <backgroundColor id="30">
+        <red>255</red>
+        <green>255</green>
+        <blue>255</blue>
+        <alpha>255</alpha>
+      </backgroundColor>
+      <borderColor id="31">
+        <red>0</red>
+        <green>0</green>
+        <blue>0</blue>
+        <alpha>255</alpha>
+      </borderColor>
+      <textColor reference="31"/>
+      <name id="32" justification="1" size="3" underlined="false">
+        <text>enum Rank</text>
+      </name>
+      <attributes id="33" justification="0" size="4" underlined="false">
+        <text></text>
+      </attributes>
+      <methods id="34" justification="0" size="4" underlined="false">
+        <text></text>
+      </methods>
+    </ClassNode>
+    <InterfaceNode id="35">
+      <children id="36"/>
+      <location class="Point2D.Double" id="37" x="300.0" y="400.0"/>
+      <id id="38" value="f5952153-0e74-451a-bfbc-04a174667e00"/>
+      <revision>1</revision>
+      <backgroundColor reference="7"/>
+      <borderColor reference="8"/>
+      <textColor reference="8"/>
+      <name id="39" justification="1" size="3" underlined="false">
+        <text>Player</text>
+      </name>
+      <methods id="40" justification="0" size="4" underlined="false">
+        <text></text>
+      </methods>
+    </InterfaceNode>
+    <ClassNode id="41">
+      <children id="42"/>
+      <location class="Point2D.Double" id="43" x="40.0" y="390.0"/>
+      <id id="44" value="cabd79d3-4632-477a-8994-b2fe087c7e03"/>
+      <revision>1</revision>
+      <backgroundColor reference="7"/>
+      <borderColor reference="8"/>
+      <textColor reference="8"/>
+      <name id="45" justification="1" size="3" underlined="false">
+        <text>PlayerId</text>
+      </name>
+      <attributes id="46" justification="0" size="4" underlined="false">
+        <text>int id</text>
+      </attributes>
+      <methods id="47" justification="0" size="4" underlined="false">
+        <text></text>
+      </methods>
+    </ClassNode>
+    <ClassNode id="48">
+      <children id="49"/>
+      <location class="Point2D.Double" id="50" x="600.0" y="180.0"/>
+      <id id="51" value="c1dc821b-01b4-40b7-b062-b38166c8b9df"/>
+      <revision>1</revision>
+      <backgroundColor reference="7"/>
+      <borderColor reference="8"/>
+      <textColor reference="8"/>
+      <name id="52" justification="1" size="3" underlined="false">
+        <text>CardSet</text>
+      </name>
+      <attributes id="53" justification="0" size="4" underlined="false">
+        <text></text>
+      </attributes>
+      <methods id="54" justification="0" size="4" underlined="false">
+        <text></text>
+      </methods>
+    </ClassNode>
+    <ClassNode id="55">
+      <children id="56"/>
+      <location class="Point2D.Double" id="57" x="600.0" y="70.0"/>
+      <id id="58" value="b2acd0b8-d318-467b-b874-48773550eb0a"/>
+      <revision>1</revision>
+      <backgroundColor reference="7"/>
+      <borderColor reference="8"/>
+      <textColor reference="8"/>
+      <name id="59" justification="1" size="3" underlined="false">
+        <text>stl::set</text>
+      </name>
+      <attributes id="60" justification="0" size="4" underlined="false">
+        <text></text>
+      </attributes>
+      <methods id="61" justification="0" size="4" underlined="false">
+        <text></text>
+      </methods>
+    </ClassNode>
+    <ClassNode id="62">
+      <children id="63"/>
+      <location class="Point2D.Double" id="64" x="880.0" y="160.0"/>
+      <id id="65" value="42134caf-8ff0-4f71-9630-98520e178f62"/>
+      <revision>1</revision>
+      <backgroundColor reference="7"/>
+      <borderColor reference="8"/>
+      <textColor reference="8"/>
+      <name id="66" justification="1" size="3" underlined="false">
+        <text>CardUtils</text>
+      </name>
+      <attributes id="67" justification="0" size="4" underlined="false">
+        <text></text>
+      </attributes>
+      <methods id="68" justification="0" size="4" underlined="false">
+        <text></text>
+      </methods>
+    </ClassNode>
+  </nodes>
+  <edges id="69">
+    <CompositionEdge id="70">
+      <start class="ClassNode" reference="19"/>
+      <end class="ClassNode" reference="12"/>
+      <startLocation class="Point2D.Double" id="71" x="50.0" y="20.0"/>
+      <endLocation class="Point2D.Double" id="72" x="40.0" y="70.0"/>
+      <transitionPoints id="73"/>
+      <id id="74" value="744b1a33-46f8-4bb3-9717-94bcb90237af"/>
+      <revision>1</revision>
+      <bentStyle name="AUTO"/>
+      <startLabel></startLabel>
+      <middleLabel></middleLabel>
+      <endLabel></endLabel>
+    </CompositionEdge>
+    <CompositionEdge id="75">
+      <start class="ClassNode" reference="26"/>
+      <end class="ClassNode" reference="12"/>
+      <startLocation class="Point2D.Double" id="76" x="50.0" y="10.0"/>
+      <endLocation class="Point2D.Double" id="77" x="40.0" y="70.0"/>
+      <transitionPoints id="78"/>
+      <id id="79" value="f2403fb8-5bd8-48cc-bed9-364c88bd5b8c"/>
+      <revision>1</revision>
+      <bentStyle name="AUTO"/>
+      <startLabel></startLabel>
+      <middleLabel></middleLabel>
+      <endLabel></endLabel>
+    </CompositionEdge>
+    <DependencyEdge id="80">
+      <start class="ClassNode" reference="3"/>
+      <end class="ClassNode" reference="41"/>
+      <startLocation class="Point2D.Double" id="81" x="20.0" y="80.0"/>
+      <endLocation class="Point2D.Double" id="82" x="70.0" y="50.0"/>
+      <transitionPoints id="83"/>
+      <id id="84" value="54c45697-e806-4b73-ae1d-aaedfc256469"/>
+      <revision>1</revision>
+      <bentStyle name="AUTO"/>
+      <startLabel></startLabel>
+      <middleLabel></middleLabel>
+      <endLabel></endLabel>
+    </DependencyEdge>
+    <InheritanceEdge id="85">
+      <start class="ClassNode" reference="48"/>
+      <end class="ClassNode" reference="55"/>
+      <startLocation class="Point2D.Double" id="86" x="50.0" y="20.0"/>
+      <endLocation class="Point2D.Double" id="87" x="50.0" y="40.0"/>
+      <transitionPoints id="88"/>
+      <id id="89" value="0fd3f696-0356-42ee-8d76-08f0e220ea8d"/>
+      <revision>1</revision>
+      <bentStyle name="AUTO"/>
+      <startLabel></startLabel>
+      <middleLabel></middleLabel>
+      <endLabel></endLabel>
+    </InheritanceEdge>
+    <CompositionEdge id="90">
+      <start class="ClassNode" reference="12"/>
+      <end class="ClassNode" reference="48"/>
+      <startLocation class="Point2D.Double" id="91" x="50.0" y="30.0"/>
+      <endLocation class="Point2D.Double" id="92" x="40.0" y="30.0"/>
+      <transitionPoints id="93"/>
+      <id id="94" value="05e1c06b-0acd-4040-9e51-e20615c5f1c8"/>
+      <revision>1</revision>
+      <bentStyle name="AUTO"/>
+      <startLabel></startLabel>
+      <middleLabel></middleLabel>
+      <endLabel></endLabel>
+    </CompositionEdge>
+    <CompositionEdge id="95">
+      <start class="InterfaceNode" reference="35"/>
+      <end class="ClassNode" reference="3"/>
+      <startLocation class="Point2D.Double" id="96" x="40.0" y="20.0"/>
+      <endLocation class="Point2D.Double" id="97" x="180.0" y="70.0"/>
+      <transitionPoints id="98"/>
+      <id id="99" value="f2cfd719-9177-48fb-9fdc-187ae9f1f33c"/>
+      <revision>1</revision>
+      <bentStyle name="AUTO"/>
+      <startLabel></startLabel>
+      <middleLabel></middleLabel>
+      <endLabel></endLabel>
+    </CompositionEdge>
+  </edges>
+</ClassDiagramGraph>]]></SCRIPT>
+	<BR />
+	<BR />
+	<IMG alt="embedded diagram image" src="data:image/png;base64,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
+GDGoBDDaNTFUZhMvw836y1/+4nwNRh1GO5oYqrqJna/BqMNoRxODJna+BqMOox1NDJrYOQhUAkY7
+rkegiZ2DwAzFaMf1CDSxcxBGnRmK0Y7rEWhi5yBUAhjtuB6BJnYOQiWA0Y7rEWhi5yBUAhjtj+6X
+X355Ij/R0q3X9Qg0sSZmKScDfqcj5uAK4XoEmlgTs8Jeo7Kv4GH9sEgmJiZWrVoVRuzmzZt/KKNy
+rtdoAU2sidF59hWauJg9e/ZEr6o+//zzn3/+edmauJzrNVpAE2tidJ59hSYuaGxsLJFIRG2aTqcz
+mcx3331XhiAu83qNFlgBTbxM3ne4WJuhiXUe5gIryKZNm7LfgNve3n7gwIEKXi/whJs4e+bX1tb2
+9PTcunWr/E1cZF2aGE2siak2p0+ffvrppxf8v7QXX3zx+++/r8j1AsuliaPlw4cPh+Xdu3drYjSx
+JoYn6Lnnnsv9rIZXXnnljTfemJubq7z1AsuricOED8upVCpvjA4PD4cvE4lEXV3d3r17b926de3a
+tXDL6tWrZ2ZmwgN+/fXX6J+Z4m8ZGhpqbW0NT5jJZAYGBhasNPtjoRZsRk9PT/iuxf3oKB2giTEX
+WBH2799f6CPM3n777XBlqbD1Aiusifv7+69cuRIWTp06FW4P2RqWd+7cGZZDLoflUL1hua+vL3r8
+4OBg+LK7u3t+fj6668iRI9nPvG/fvviv3dnr+vTTT8Ny+DMsh2fTxGhiTUzVXdsKeOGFF8Kf0Qsx
+FbNeYNk1cenvnYjefBwWLl68GJabmprCcnt7e1i+dOlS9Jjm5ubw5eTkZFzbLS0t2c989+7dvJuR
+yWTCcvS25unpaU2MJtbEVJX333+/UJtu2LAhfuWlYtYLLKMmjtTV1fX09IQMze3UsbGxjo6OdDod
+f0JNfNfGjRvD8qFDh8KfIWeL/IU7fG+h2s6+ZcG9mhhNrImpKjMzM8lkMvcismrVqtbW1tu3b1fY
+eoFl1MQPvKuxsTEshzIOy/Pz89l3jYyMxCeOffv2xd8evU4cF3bxlea+Thx9o9eJ0cSamCr0ySef
+5LbpW2+9dfz48YpcL7BimrihoSEsT0xMhCDu7e1d8F3hL9DRLWfPno1vPHr0aPR+4tnZ2fBd586d
+27ZtWylNHL3kHP0rVfTeYk2MJtbEVJtnn302O0xffvnltra2Mnz4w5NaL7Aymvj8+fPhpJD9xonc
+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
+0MQAAPBQ/g/h4BHwfbuD6gAAAABJRU5ErkJg" />
+</BODY>
+</HTML>
