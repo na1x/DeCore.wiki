@@ -1,5 +1,9 @@
 #Internals
 
+_Please note:_
+- _the page is targeted to engine developers and barely usable for the library users;_
+- _the provided information soon or later will obsolete, in the case please see code comments for actual information._
+
 Some design internals:
 
 ![](images/top_level.png)
